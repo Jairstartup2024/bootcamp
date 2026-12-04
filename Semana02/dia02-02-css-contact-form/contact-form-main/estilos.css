@@ -1,0 +1,23 @@
+body {
+     background-color:hsl(148, 38%, 91%);
+     display: flex; /*flex box */
+     justify-content: center;
+     align-items: center;
+
+     height: 100vh;
+}
+.contact-form {
+    border: 1px solid red; 
+
+    width: 400px;
+    background-color: white;
+}
+
+h1 {
+    border: 1px solid red;
+
+    margin: 0;
+    margin-bottom: 32px;
+    color: hsl(187, 24%, 22%);
+}
+
