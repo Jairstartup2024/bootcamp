@@ -3,49 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CSS: Posicionamiento</title>
+  <title>CSS: Modelo de caja</title>
   <style>
-    .producto {
-      position: relative;
-      width: 220px;
-      height: 160px;
+    .box {
+      background-color: red;
+
+      width: 200px;
+      height: 50px;
+
+      margin: 10px; /* Espacio externo */
+      margin: 16px 20px; /* Arriba y abajo, izquierda y derecha */
+      margin: 16px 20px 30px; /* Arriba, derecha e izquierda, abajo */
+      margin: 16px 20px 30px 40px; /* Arriba, derecha, abajo, izquierda */
+      border: 5px solid green;
+      padding: 10px; /* Espacio interno */
+
+      box-sizing: content-box; /*Por defecto, no lo incluye el padding, margin, border en el calculo de la caja */
+      box-sizing: border-box; 
+    }
+
+    .bloque {
       background-color: lightcoral;
+      display: block; /* Valor por defecto */
+    }
+    .enlinea {
+      background-color: lightgreen;
+      display: inline;
+    }
+    .enlinea-bloque {
+      background-color: lightpink;
+      display: inline-block;
     }
 
-    .oferta {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      background-color: goldenrod;
-    }
-
-    nav { padding: 12px; background-color: lightskyblue; }
-    p { margin: 0 0 16px; }
-    section { height: 1200px; padding: 16px; }
-    footer { padding: 12px; background-color: gold; }
-
-    .aviso {
-      position: fixed; /* Siempre pegado a la ventana */
-      right: 0;
-      bottom: 0;
-      left: 0;
-    }
-
-    .menu {
-      position: sticky; /* Se pega al llegar arriba */
-      top: 5px;
-    }
+    .tarjeta {
+  box-sizing: border-box;
+  width: 300px;
+  padding: 24px;
+  border: 2px solid seagreen;
+  margin: 16px;
+}
   </style>
 </head>
 <body>
-  <div class="producto">
-    Zapatillas
-    <span class="oferta">-50%</span>
-  </div>
+  <div class="box">Esto es una caja</div>
 
-  <p>Desplázate hacia abajo y mira qué barras se quedan.</p>
-  <nav class="menu">Menú: me pego arriba al llegar</nav>
-  <section>Contenido largo de la página…</section>
-  <footer class="aviso">Aviso: siempre abajo de la ventana</footer>
+  <!-- Tipos de caja -->
+   <div class="bloque">BLOQUE</div>
+   <div class="enlinea">ENLINEA</div>
+   <div class="enlinea">ENLINEA</div>
+   <div class="enlinea">ENLINEA</div>
+   <div class="enlinea-bloque">ENLINEA Y BLOQUE</div>
+   <div class="enlinea-bloque">ENLINEA Y BLOQUE</div>
+
+   <!--RETO DOCENTE-->
+   <h2> este es el reto</h2>
+
+   <article class="tarjeta">
+  <h2>Plan básico</h2>
+  <p>Ideal para empezar a publicar tus proyectos.</p>
+</article>
+
 </body>
 </html>
