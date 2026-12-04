@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500;700&display=swap");
+
+:root {
+  --green-500: hsl(158, 36%, 37%);
+  --green-700: hsl(158, 42%, 18%);
+  --black: hsl(212, 21%, 14%);
+  --grey: hsl(228, 12%, 48%);
+  --cream: hsl(30, 38%, 92%);
+  --white: hsl(0, 0%, 100%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 28px 16px;
+  background-color: var(--cream);
+  color: var(--grey);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Tarjeta */
+main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 600px;
+  min-height: 450px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: var(--white);
+}
+
+/* Fotografía */
+.photo {
+  background-image: url("images/image-product-desktop.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Información del producto */
+.content {
+  min-width: 0;
+  padding: 32px;
+  overflow-wrap: break-word;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  margin-bottom: 24px;
+  color: var(--black);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.content p {
+  line-height: 1.65;
+}
+
+/* Precios */
+.content > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin: 24px 0 28px;
+}
+
+.content > div span {
+  color: var(--green-500);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.content > div s {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+/* Botón */
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  background-color: var(--green-500);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+button img {
+  display: block;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+button:hover,
+button:active {
+  background-color: var(--green-700);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--green-700);
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 343px;
+    min-height: auto;
+  }
+
+  .photo {
+    aspect-ratio: 343 / 240;
+    background-position: center 40%;
+  }
+
+  .content {
+    padding: 24px;
+  }
+
+  .content h2 {
+    margin-bottom: 12px;
+  }
+
+  .content h1 {
+    margin-bottom: 16px;
+  }
+
+  .content > div {
+    margin: 24px 0 20px;
+  }
+}
