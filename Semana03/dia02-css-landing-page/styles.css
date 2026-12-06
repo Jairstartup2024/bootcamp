@@ -1,0 +1,82 @@
+ /*GENERALES*/ 
+
+ /* SELECTOR UNIVERSAL */
+
+ *{
+    box-sizing: border-box;
+    margin: 0;
+ }
+
+ html {
+    font-size: 14px;
+ }
+
+/* font-family: "Raleway", sans-serif;
+font-family: "Open Sans", sans-serif; */
+
+ body{
+    background-color: hsl(218, 28%, 13%);
+
+    color: hsl(0, 0%, 100%);
+    font-family: "Open Sans", sans-serif;
+ }
+
+ a{
+color: inherit;
+text-decoration: line-through;
+ }
+
+ img{
+max-width: 100%; /*Nunca sale de su contenedor */
+height: auto;
+ }
+
+ h1{
+    font-family: "Raleway", sans-serif;
+ }
+
+ 
+ .hideen {
+  display: none;
+ }
+
+ -wrapper{
+    width: min(100% -42px,1440px);
+    margin: 0 auto;
+ }
+ /*HEADER SECTION*/
+ 
+ .header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding top: 42px;
+margin: 0 1rem;
+}
+
+.header__nav{
+display: flex;
+gap: 42px;
+font-family: "Raleway", sans-serif;
+}
+
+.hero{
+
+}
+
+.hero__image{
+
+}
+
+.hero__title{
+
+}
+
+.hero__text{
+
+}
+
+.hero__button{
+    
+}
