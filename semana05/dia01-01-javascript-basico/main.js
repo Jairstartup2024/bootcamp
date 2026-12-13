@@ -254,4 +254,157 @@ while ( j < 10 ){
 // do while
 
 
+// do while
+
+// TODO: investiguen la diferencia con while
+
+// EJERCICIOS
+
+// 1. Dado un número, mostrar "par y mayor a 10", "par y menor o igual a 10", "Impar"
+
+// 2. Dado un número entero, escribe un programa que:
+// - Muestre "fizzbuzz" si el número es divisible entre 3 y 5.
+// - Muestre "fizz" si el número es divisible solo entre 3.
+// - Muestre "buzz" si el número es divisible solo entre 5.
+// - En cualquier otro caso, debe mostrar el mismo número.
+
+// 10. Funciones
+
+console.log("FUNCIUONES------------")
+// Una función es un bloque de código reutilizable que hace una tarea. 
+
+// ENTRADA -> [Lógica] -> SALIDA CON EL RESULTADO
+
+function saludar (){
+    // LÓGICAA DE LA FUNCIÓN
+    console.log("Hola a las funciones!")
+}
+
+console.log("Hola")
+
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+
+// Funciones con parámetros
+
+function saludarConNombre(nombre) {
+  console.log('Hola ' + nombre)
+}
+
+saludarConNombre('Victor')
+saludarConNombre()
+
+// Funciones que retornan valores
+
+function sumar(a,b){
+    // return a + b // devuelve solo el resultado de lo que se opere
+    const suma= a + b
+    return suma
+}
+
+console.log (sumar(2,3)) //5
+
+function esPar(numero){
+    return numero % 2 === 0
+}
+
+console.log (esPar(4))
+console.log (esPar(7))
+
+// TODO: Ejercicios
+
+// 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+
+function doble(numero){
+    return numero * 2
+}
+console.log(doble(8))
+console.log(doble(389))
+
+// 2. Crear una función que reciba dos números y devuelva el mayor por consola
+
+function encontrarElMayor(numero1, numero2) {
+  if (numero1 > numero2) {
+    return numero1
+  } else if (numero2 > numero1) {
+    return numero2
+  } else {
+    return "Los números son iguales"
+  }
+}
+
+console.log(encontrarElMayor(10,20)) //20
+console.log(encontrarElMayor(78,8)) //78
+console.log(encontrarElMayor(66,66)) // Los Números son iguales
+
+// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
+
+function fizzBuzz(numero) {
+    if (numero % 3 === 0 && numero % 5 === 0) {
+        return "fizzbuzz";
+    } else if (numero % 3 === 0) {
+        return "fizz";
+    } else if (numero % 5 === 0) {
+        return "buzz";
+    } else {
+        return numero;
+    }
+}
+
+// Así lo llamas y lo ves en la consola:
+console.log(fizzBuzz(15)); // Muestra: fizzbuzz
+
+// Métodos de cadenas de texto
+
+// Propiedad .length
+
+console.log("Hola" .length) //4
+
+//Acdeder a caracteres, cada letra tiene una posición (empieza con 0)
+
+let miNombre = "Victor"
+console.log(miNombre)
+console.log(miNombre[0])
+console.log(miNombre[1])
+console.log(miNombre[2])
+
+// Metodos importantes de las cadenas de texto
+
+console.log(miNombre.toLowerCase())
+console.log(miNombre.toUpperCase())
+console.log(miNombre.includes("to")) // true
+console.log(miNombre.includes("Hola")) // fin
+
+// TODO: EJERCICIOS
+
+// 1. Dado un string, crear una función llamada evaluarTexto que devuelva: "Largo" si tiene más de 10 caracteres y "Corto" si tiene 10 o menos.
+
+function evaluarTexto(texto) {
+  if (texto.length > 10) {
+    return "Largo"
+  } else {
+    return "Corto"
+  }
+}
+
+console.log(evaluarTexto("Hola mundo")) // corto
+console.log(evaluarTexto("Javascript me gusta mucho")) // largo
+
+// 2. Dado un string, crear una función llamada invertirTexto que devuelve el texto invertido. Ej. hola -> aloh
+
+function invertirTexto(texto){
+    return texto.split("").reverse().join("")
+}
+
+function invertirTextoV2(texto){
+    let textoInvertido= ""
+    for (let i = texto.length - 1; i>=0; i--){
+        textoInvertido = textoInvertido + texto[i]
+    }
+    return textoInvertido
+}
+
+console.log(invertirTextoV2("hola")) //aloh
+console.log(invertirTextoV2("RODRIGO")) //aloh
 
