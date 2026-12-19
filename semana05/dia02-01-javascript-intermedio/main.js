@@ -170,3 +170,91 @@ const sumatoriaConReduce = numeros2.reduce(function(acumulador, valorActual) {
   return acumulador + valorActual
 }, 0)
 console.log(sumatoriaConReduce)
+
+// OBJETOS, una forma de guardar información en pares de claves: valor 
+// un objeto sirve para agrupar datos relacionados en un solo lugar 
+
+const miObjetoVacio = {}
+
+console.log(miObjetoVacio)
+
+const persona = {
+  nombre: 'Miguel',
+  edad: 28,
+  esProgramador: true,
+  "mi color favorito": 'azúl',
+  coloresFavoritos: ['rosado', 'rojo', 'verde'],
+  suma(a, b) {
+    return a + b
+  }
+}
+
+// Leer campos (claves) de un objeto (notación de punto y la de corchete)
+console.log(persona)
+console.log(persona.nombre) // Miguel 
+console.log(persona.edad) //28
+console.log(persona.esProgramador) // true 
+console.log(persona.coloresFavoritos) 
+console.log(persona.coloresFavoritos[2]) 
+console.log(persona["mi color favorito"])
+console.log(persona.estadoCivil) //??
+
+persona.edad = 125
+console.log(persona)
+
+// Eliminar las propiedades de un objeto
+
+delete persona.esProgramador
+persona.coloresFavoritos = undefined
+console.log(persona)
+
+// Insertar una nueva propiedad a un objeto
+
+persona.platilloFavorito = "Ceviche de conchas negras"
+persona["juegos favoritos"] = ["Crash Team Racing", "Mario", "Minecraft","GTA 6"]
+console.log(persona)
+
+console.log(persona.suma(5,9)) // 14
+
+// encadenar funcione
+
+// Podemos encadenar métodos de arreglos para que cada uno devuelve un arreglo
+// (map, filter, reduce)
+
+
+const alumnos = [
+{nombre: "Ana", nota:15},
+{nombre: "Luis", nota:9},
+{nombre: "Carla", nota:18},
+]
+
+// traer solo nombres de los alumnos que tengan la nota mayor o igual a 14
+
+const nombres = alumnos.filter(function(alumno){
+return alumno.nota >= 14
+})
+.map(function (alumno) {
+ return alumno.nombre
+})
+
+console.log(nombres) // ana y carla
+
+
+// TODO: Devuelve una lista con los nombres de los alumnos con nota de 11 o más, en el mismo orden.
+
+const alumnos2 = [
+  {nombre: "Ana", nota: 15},
+  {nombre: "Luis", nota: 9},
+];
+
+const aprobados = alumnos2
+  .filter((alumno) => {
+    return alumno.nota >= 11;
+  })
+  .map((alumno) => {
+    return alumno.nombre;
+  });
+
+
+
+
