@@ -181,6 +181,20 @@ const cadena = "Jose"
 console.log(cadena === "Jose") // true
 
 
+// Operadores Lógicos (AND, OR, NEGACIÓN)
+console.log(true && false) // false
+console.log(true && true) // true
+
+console.log(false|| true) // true
+console.log(false || false) // false
+
+console.log(!true) // Flase
+console.log(!false) // true
+
+
+
+
+
 // Concatenación (unir textos)
 let nombre2 = "Victor"
 let edad2 = 40
